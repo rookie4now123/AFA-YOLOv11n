@@ -1,0 +1,6 @@
+# Core versions documented for the thesis environment.
+# For CUDA 12.1, install the matching PyTorch wheels from the official PyTorch
+# index before installing this file (see README.md).
+torch==2.1.2
+torchvision==0.16.2
+ultralytics>=8.3,<8.4

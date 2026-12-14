@@ -1,0 +1,8 @@
+test/
+train/
+val/
+dataBackup/
+__pycache__/
+tiles/
+train - copy/
+runs/

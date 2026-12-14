@@ -1,0 +1,22 @@
+train: ./train/images
+val: ./val/images
+test: ./test/images
+
+nc: 15
+names: [
+  'plane',               # D01
+  'ship',                # D02
+  'storage-tank',        # D03
+  'baseball-diamond',    # D04
+  'tennis-court',        # D05
+  'basketball-court',    # D06
+  'ground-track-field',  # D07
+  'harbor',              # D08
+  'bridge',              # D09
+  'large-vehicle',       # D10
+  'small-vehicle',       # D11
+  'helicopter',          # D12
+  'roundabout',          # D13
+  'soccer-ball-field',   # D14
+  'swimming-pool'        # D15
+]
